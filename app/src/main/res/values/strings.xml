@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">CSE226</string>
+    <string name="title_activity_modalsheet">Modalsheet</string>
+    <string name="title_activity_standard_bottom_sheet">StandardBottomSheet</string>
+    <string name="title_activity_custom_dialog">CustomDialog</string>
+    <string name="title_activity_example_custom_dialog">ExampleCustomDialog</string>
+    <string name="title_activity_launched_effect">LaunchedEffect</string>
+    <string name="title_activity_coroutine_scope">CoroutineScope</string>
+    <string name="title_activity_coroutine_launched_effect_demo">CoroutineLaunchedEffectDemo
+    </string>
+    <string name="title_activity_launchedeffect_with_sideeffect">launchedeffect_with_sideeffect
+    </string>
+    <string name="title_activity_launchedeffect">Launchedeffect_</string>
+    <string name="title_activity_effect_demo">EffectDemo</string>
+    <string name="title_activity_flow_type_demo">FlowTypeDemo</string>
+    <string name="title_activity_custom_alert_dialog_gym_card">CustomAlertDialog_GymCard</string>
+    <string name="title_activity_event_finder_bottom_sheet">EventFinder_BottomSheet</string>
+    <string name="title_activity_cab_booking_demo_suspend_job_dispatchers">
+        CabBookingDemo_SuspendJobDispatchers
+    </string>
+    <string name="title_activity_view_model_demo">ViewModelDemo</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_activity_modal_view_recipe_api">ModalView_Recipe_Api</string>
+    <string name="title_activity_ui_state_demo2">UiStateDemo2</string>
+    <string name="title_activity_business_state_demo">BusinessStateDemo</string>
+    <string name="title_activity_saved_state_handle_demo">SavedStateHandleDemo</string>
+    <string name="title_activity_room_database">RoomDatabase</string>
+    <string name="title_activity_shopping_cart_room_database">ShoppingCartRoomDatabase</string>
+    <string name="title_activity_manyto_many_room_database">ManytoManyRoomDatabase</string>
+    <string name="title_activity_map_permission_request_demo">MapPermissionRequestDemo</string>
+    <string name="title_activity_map_gms">MapGMS</string>
+    <string name="title_activity_map_location">MapLocation</string>
+    <string name="title_activity_geocoding_and_reverse_coding">GeocodingAndReverseCoding</string>
+    <string name="title_activity_cart_calculator_test">CartCalculatorTest</string>
+</resources>

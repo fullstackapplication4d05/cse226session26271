@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CSE226">
+        <activity
+            android:name="Unit_3.BusinessStateDemo"
+            android:exported="true"
+            android:label="@string/title_activity_business_state_demo"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_3.UiStateDemo2"
+            android:exported="true"
+            android:label="@string/title_activity_ui_state_demo2"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_3.ModalView_Recipe_Api"
+            android:exported="true"
+            android:label="@string/title_activity_modal_view_recipe_api"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_3.MainActivity"
+            android:exported="true"
+            android:label="@string/title_activity_main"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_3.ViewModelDemo"
+            android:exported="true"
+            android:label="@string/title_activity_view_model_demo"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_2.CabBookingDemo_SuspendJobDispatchers"
+            android:exported="true"
+            android:label="@string/title_activity_cab_booking_demo_suspend_job_dispatchers"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_1.EventFinder_BottomSheet"
+            android:exported="true"
+            android:label="@string/title_activity_event_finder_bottom_sheet"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_1.CustomAlertDialog_GymCard"
+            android:exported="true"
+            android:label="@string/title_activity_custom_alert_dialog_gym_card"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_2.FlowTypeDemo"
+            android:exported="true"
+            android:label="@string/title_activity_flow_type_demo"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_1.EffectDemoActivity"
+            android:exported="true"
+            android:label="@string/title_activity_effect_demo"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_1.Launchedeffect_Activity"
+            android:exported="true"
+            android:label="@string/title_activity_launchedeffect"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_1.SideEffectActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_2.CoroutineLaunchedEffectDemo"
+            android:exported="true"
+            android:label="@string/title_activity_coroutine_launched_effect_demo"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_2.CoroutineScope"
+            android:exported="true"
+            android:label="@string/title_activity_coroutine_scope"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_1.LaunchedEffect"
+            android:exported="true"
+            android:label="@string/title_activity_launched_effect"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_1.CustomDialog"
+            android:exported="true"
+            android:label="@string/title_activity_custom_dialog"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_1.StandardBottomSheet"
+            android:exported="true"
+            android:label="@string/title_activity_standard_bottom_sheet"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_1.Modalsheet"
+            android:exported="true"
+            android:label="@string/title_activity_modalsheet"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.CSE226" />
+        <activity
+            android:name="Unit_3.SavedStateHandleDemo"
+            android:exported="true"
+            android:label="@string/title_activity_saved_state_handle_demo"
+            android:theme="@style/Theme.CSE226"
+            android:windowSoftInputMode="adjustResize" />
+        <!-- <activity -->
+        <!-- android:name="Unit_5.RoomDatabaseActivity" -->
+        <!-- android:exported="true" -->
+        <!-- android:label="@string/title_activity_room_database" -->
+        <!-- android:theme="@style/Theme.CSE226" -->
+        <!-- android:windowSoftInputMode="adjustResize"></activity> -->
+        <!-- <activity -->
+        <!-- android:name="Unit_5.StockDemoActivity" -->
+        <!-- android:exported="true" -->
+        <!-- android:label="@string/title_activity_shopping_cart_room_database" -->
+        <!-- android:theme="@style/Theme.CSE226" -->
+        <!-- android:windowSoftInputMode="adjustResize"> -->
+        <!-- <intent-filter> -->
+        <!-- <action android:name="android.intent.action.MAIN" /> -->
+
+
+        <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
+        <!-- </intent-filter> -->
+        <!-- </activity> -->
+        <!-- <activity -->
+        <!-- android:name="Unit_6.ManytoManyRoomDatabase" -->
+        <!-- android:exported="true" -->
+        <!-- android:label="@string/title_activity_manyto_many_room_database" -->
+        <!-- android:theme="@style/Theme.CSE226" -->
+        <!-- android:windowSoftInputMode="adjustResize"> -->
+        <!-- <intent-filter> -->
+        <!-- <action android:name="android.intent.action.MAIN" /> -->
+
+
+        <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
+        <!-- </intent-filter> -->
+        <!-- </activity> -->
+        <!-- <activity -->
+        <!-- android:name="Unit_6.MapPermissionRequestDemo" -->
+        <!-- android:exported="true" -->
+        <!-- android:label="@string/title_activity_map_permission_request_demo" -->
+        <!-- android:theme="@style/Theme.CSE226" -->
+        <!-- android:windowSoftInputMode="adjustResize"> -->
+        <!-- <intent-filter> -->
+        <!-- <action android:name="android.intent.action.MAIN" /> -->
+
+
+        <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
+        <!-- </intent-filter> -->
+        <!-- </activity> -->
+        <!-- <activity -->
+        <!-- android:name="Unit_6.MapGMS" -->
+        <!-- android:exported="true" -->
+        <!-- android:label="@string/title_activity_map_gms" -->
+        <!-- android:theme="@style/Theme.CSE226" -->
+        <!-- android:windowSoftInputMode="adjustResize"> -->
+        <!-- <intent-filter> -->
+        <!-- <action android:name="android.intent.action.MAIN" /> -->
+
+
+        <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
+        <!-- </intent-filter> -->
+        <!-- </activity> -->
+        <!-- <activity -->
+        <!-- android:name="Unit_6.MapLocation" -->
+        <!-- android:exported="true" -->
+        <!-- android:label="@string/title_activity_map_location" -->
+        <!-- android:theme="@style/Theme.CSE226" -->
+        <!-- android:windowSoftInputMode="adjustResize"></activity> -->
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyD16AodZ8Ecxy_yLm0Zbh8SGrPKSvRMVTA" />
+
+        <activity
+            android:name="Unit_5.GeocodingAndReverseCoding"
+            android:exported="true"
+            android:label="@string/title_activity_geocoding_and_reverse_coding"
+            android:theme="@style/Theme.CSE226"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="Unit_6.CartCalculatorTest"
+            android:exported="true"
+            android:label="@string/title_activity_cart_calculator_test"
+            android:theme="@style/Theme.CSE226"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
